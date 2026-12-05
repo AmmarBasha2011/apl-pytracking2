@@ -1,0 +1,20 @@
+{
+  "name": "pytracking2",
+  "package": "pytracking2",
+  "version": "1.0.0",
+  "title": "مكتبة pytracking2 — مكتبة pytracking للغة APL للغة APL",
+  "description": "مكتبة pytracking للغة APL. كلمات عربية للغة APL تلف حزمة pytracking.",
+  "entry": "pytracking2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytracking2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytracking2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytracking2"
+}
